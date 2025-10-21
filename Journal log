@@ -1,0 +1,38 @@
+Friday 04/26:   Overview:  write the code for two inheritance: Service and User, and their children classes as well.
+include the private field, getter, setter, and functions of those class
+
+                  2 hours coding:
+                  set up Service hierarchy. write code for Service, Flight and Hotel. Also write all functions
+                    in those class.
+                  also include the enum class of RoomTYpe and SeatClass
+                  create Transportation interface that can be implemented by Flight
+
+Saturday 04/27:  Overview:  some revision to the previous code, complete the User hierarchy.
+                  1.5 hour coding:
+                  write code for User, Customer and Administrator, also include the functions of all class
+
+Change that I did: Under User hierarchy, instead of using FreeUser and PremiumUser, I change it to Customer and
+    Administrator. The reason for this change is that, if the User hierarchy only contain all customer, then
+    there is no need to generate FreeUser class: we can just have User class for the free user, and let PremiumUser
+    to extend from User. Now I add Administrator class for the stuff of the travel website. And I add a boolean
+    variable "isPrime" for Customer to distinguish between Premium user and Free user.
+
+Tuesday 04/30: 30 min coding: create fake data for Flight and Hotel, make sure the format is correct
+                1h 30 min coding: elaborate on the AxpediaService (System) class, write method to read file into list
+                    of services, write method to add new service into the existing file
+               30 min: writing the structure of the main System class (Still need to add more details)
+
+                next time what to do: elaborate on the menu enum class, using BFF and u input method to get message from
+                user perform different functions
+
+Friday 05/03: 30 mins coding revise my code last time
+              30 mins coding to construct the main structure of AxpediaSyetem (while for each menu option, the specific
+                method hasn't been written;
+              2 hours finish coding for first half of the AxpediaSyetem method, adding some private helper methods
+                include login, logout, display service, viewBookList
+              about 2.5 hours finish all coding for the AxpediaSyetem method, adding some private helper methods,
+                include bookService, viewUser, deleteUser and addService
+
+Saturday 05/04: 2.5 hours finishing the final report. 
+		1 hour for the overview, introduction and sample run. 1.5 hour for the reflection
+		30 minutes for the UML diagrams and run the test

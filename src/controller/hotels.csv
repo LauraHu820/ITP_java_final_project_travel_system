@@ -1,0 +1,21 @@
+Hotel,Hotel Name,Price,Quantity,Location,Room,Rating,Date,ContainBreakfast
+Hotel,Grand Hyatt,200.0,50,New York,SINGLE_BED,4.5,2024-05-01,true
+Hotel,Hilton,150.0,100,Los Angeles,DOUBLE_BED,4.2,2024-05-02,false
+Hotel,Marriott,300.0,30,London,LUXURY_SUITE,4.8,2024-05-03,true
+Hotel,InterContinental,180.0,80,Paris,SINGLE_BED,4.3,2024-05-04,false
+Hotel,Ritz-Carlton,400.0,20,Tokyo,DOUBLE_BED,4.7,2024-05-05,true
+Hotel,Four Seasons,500.0,15,Sydney,LUXURY_SUITE,4.9,2024-05-06,true
+Hotel,Shangri-La,250.0,70,Shanghai,SINGLE_BED,4.4,2024-05-07,false
+Hotel,Westin,180.0,90,Mumbai,DOUBLE_BED,4.2,2024-05-08,true
+Hotel,Sheraton,220.0,60,Berlin,SINGLE_BED,4.3,2024-05-09,true
+Hotel,Hyatt Regency,280.0,40,Dubai,LUXURY_SUITE,4.8,2024-05-10,false
+Hotel,Novotel,120.0,120,Mexico City,DOUBLE_BED,4.0,2024-05-11,true
+Hotel,W,350.0,25,Seoul,SINGLE_BED,4.6,2024-05-12,false
+Hotel,Fairmont,400.0,20,Vancouver,LUXURY_SUITE,4.7,2024-05-13,true
+Hotel,Omni,180.0,80,Miami,DOUBLE_BED,4.2,2024-05-14,true
+Hotel,DoubleTree,200.0,60,Rome,SINGLE_BED,4.4,2024-05-15,false
+Hotel,The Peninsula,600.0,10,Hong Kong,LUXURY_SUITE,4.9,2024-05-16,true
+Hotel,Mandarin Oriental,500.0,15,Beijing,SINGLE_BED,4.8,2024-05-17,false
+Hotel,St. Regis,300.0,30,Moscow,DOUBLE_BED,4.5,2024-05-18,true
+Hotel,Hilton Garden Inn,150.0,100,Singapore,SINGLE_BED,4.1,2024-05-19,true
+Hotel,Conrad,250.0,70,Amsterdam,DOUBLE_BED,4.3,2024-05-20,false
